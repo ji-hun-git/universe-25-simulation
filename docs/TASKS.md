@@ -1,7 +1,7 @@
 # TASKS.md — prioritized task list
 
 Each card gives the goal, the files, the acceptance criteria and the task.  
-Before starting a card, read `HANDOFF.md`, `PLAN.md`, `NOTES.md` and the card. Obey H2 (no play reward).
+Before starting a card, read `README.md`, `docs/PHASE4_DESIGN.md` and the card. (`HANDOFF.md`, `PLAN.md` and `NOTES.md`, cited below, are the lab's private working notes and are not in this repository.) Obey H2 (no play reward).
 
 Legend: **P0** blocking · **P1** high · **P2** medium · **P3** polish
 

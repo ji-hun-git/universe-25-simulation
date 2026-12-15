@@ -10,14 +10,12 @@ Two things share one simulator:
   are stated (README, "How close is it").
 - **A research programme.** Do play-like behaviours emerge in learning agents that are given
   abundance rather than scarcity? The hypotheses and stop rules are preregistered in
-  `PLAN.md`.
+  the lab's private log (cited as "PLAN").
 
 Read first, as far as your change needs:
-1. `HANDOFF.md`: the full state, architecture and roadmap.
-2. `PLAN.md`: the hypotheses and stop rules.
-3. `NOTES.md`: dated results, negative ones included.
-4. `docs/TASKS.md`: open tasks with acceptance criteria.
-5. `docs/PHASE4_DESIGN.md` and `docs/RESEARCH_DIGEST.md`, if you touch agents, policies,
+1. `README.md`: the state, the results and their limits.
+2. `docs/TASKS.md`: open tasks with acceptance criteria.
+3. `docs/PHASE4_DESIGN.md` and `docs/RESEARCH_DIGEST.md`, if you touch agents, policies,
    learning, the play metrics or the record's targets.
 
 ## Hard rules
@@ -31,7 +29,7 @@ Read first, as far as your change needs:
   (`tests/test_golden.py`) must not change unless a change is meant to alter the model.
 - **New model mechanisms** are preregistered in a design document before code, are off by
   default, and are bit-identical when off.
-- **Report results honestly in `NOTES.md`**, including failed calibrations and null results. Do
+- **Report results honestly** (in the PR and the relevant `docs/` file), including failed calibrations and null results. Do
   not overclaim "fun", play or world models.
 - **Seeds** are 7000–9999 and are tracked in `docs/SEEDS.md`. Fresh validation seeds are read
   once.
@@ -65,7 +63,7 @@ python -X utf8 tests/run_tests.py               # everything, golden trajectorie
 ## Definition of done
 
 - The tests pass, and the H2 audit is clean.
-- `NOTES.md` is updated if the change is empirical.
+- The relevant `docs/` file is updated if the change is empirical.
 - The task's acceptance criteria are met.
 - If a headline number or a phase-4 verdict changed:
   - redraw the hero figure (`docs/FIGURES.md`: edit `docs/figures/phase4_ledger.yaml`, then run

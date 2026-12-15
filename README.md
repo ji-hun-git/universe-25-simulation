@@ -80,7 +80,7 @@ These are medians of 48 runs on seeds never used to fit the model.
 
 So the model reproduces how many mice there were, not how they behaved. Three refits and five
 revisions of a behavioural mechanism tried to close that gap; all are documented, none passed
-(`NOTES.md`). Run `universe25 check --seeds 9112-9159` to reproduce the 48-run check.
+(dated in the private lab log). Run `universe25 check --seeds 9112-9159` to reproduce the 48-run check.
 
 ## Watch it
 
@@ -138,8 +138,9 @@ Calhoun, J. B. Death squared: the explosive growth and demise of a mouse populat
 | **Viewer** (phase 3) | Plan and 3D views, recordings and live runs, and a dashboard (`viewer/`; section "Viewer" below). |
 | **Play emergence** (phase 4) | Learned and evolved agents, with no play reward and detectors used only for evaluation. H-d to H-l have been read, and none gives evidence of play either way (hero figure, panel d). The scarcity line stopped on 2026-11-16. |
 
-The full state is in `HANDOFF.md`, the dated results in `NOTES.md`, and the hypotheses in
-`PLAN.md` §15.
+The lab's working notes (full state, dated results and the preregistered hypotheses) are kept in a
+private log and are not part of this repository. Citations such as "NOTES 2026-11-19" or "PLAN §15"
+refer to dated entries in that log; the design and results that matter for the code are in `docs/`.
 
 ## How close is the reference colony to the original?
 
@@ -398,7 +399,7 @@ reversible, density-graded loss of nursing effectiveness: Calhoun's phase-C infa
 starvation is lethal within days. Conception is a once-per-day process and agents hold each
 decision for 1/6 day, so results do not depend on the tick resolution. No parameter names a
 collapse day.
-`calibration.json` reports honest error; see `NOTES.md` for the current fit and its misses.
+`calibration.json` reports honest error; the current fit and its misses are summarised in "How close is the reference colony to the original?" above.
 
 Calibration (CMA-ES) runs from the repo-local `.venv` (has optuna; the shared lab venv does not):
 
@@ -422,8 +423,6 @@ scripts/          calibrate.py, calibrate_optuna.py, benchmark_backends.py, view
                   hero_figure.py
 viewer/           colony viewer (static HTML / JS; scripts/viewer_serve.py serves it)
 _output/          runs (gitignored)
-PLAN.md           mini-prereg (§15: phase 4 learning arms)
-NOTES.md          dated results
 docs/             TASKS.md, PHASE4_DESIGN.md (learning agents, detectors), RESEARCH_DIGEST.md (record + literature), NVIDIA_STACK.md,
                   PRIOR_WORK.md (earlier Universe 25 research), FIGURES.md (figure registry)
 docs/figures/     hero.png and hero.json, phase4_ledger.yaml (panel d), src/ (the renders of panel a)
