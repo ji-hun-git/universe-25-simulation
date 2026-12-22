@@ -466,3 +466,10 @@ python scripts\probe_nvidia.py
 
 Integrated: Warp, PyTorch CUDA NVTX hooks, CUDA Graph scaffolding, Newton stub, USD (`pxr`) pen export.  
 Planned: Warp tick kernels + CUDA Graph capture, Newton rigid playground, Isaac Lab / Gymnasium vec env, Omniverse live session.
+
+
+## Related repositories
+
+- [Detector validation summary](docs/DETECTOR_VALIDATION_SUMMARY.md): how the Burghardt-criterion detectors are validated on synthetic classes.
+- [ethical-research](https://github.com/ji-hun-git/ethical-research): a research-integrity skill with benchmarks and stored jury votes.
+- [ai-agent-building-kit](https://github.com/ji-hun-git/ai-agent-building-kit): agent harnesses with release gates and a stored benchmark.
