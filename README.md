@@ -473,3 +473,9 @@ Planned: Warp tick kernels + CUDA Graph capture, Newton rigid playground, Isaac 
 - [Detector validation summary](docs/DETECTOR_VALIDATION_SUMMARY.md): how the Burghardt-criterion detectors are validated on synthetic classes.
 - [ethical-research](https://github.com/ji-hun-git/ethical-research): a research-integrity skill with benchmarks and stored jury votes.
 - [ai-agent-building-kit](https://github.com/ji-hun-git/ai-agent-building-kit): agent harnesses with release gates and a stored benchmark.
+
+## Security and changelog
+
+- Contributor guide: [CONTRIBUTING.md](CONTRIBUTING.md)
+- Security reporting and local-viewer scope: [SECURITY.md](SECURITY.md)
+- Release and commit history: [CHANGELOG.md](CHANGELOG.md)
